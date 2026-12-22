@@ -249,3 +249,6 @@ footer .fmark{font-weight:600}
 .mono small{font-family:"Outfit",sans-serif;font-size:15px;line-height:1.5;color:#c9d6e3}
 .map{position:relative;overflow:hidden;padding:0}
 .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:1}
+
+.hero h1{font-size:clamp(28px,4.2vw,52px)}
+.hero h1 span{display:inline-block}
