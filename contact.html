@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>お問い合わせ｜かなめ住まい工房</title>
+<meta name="color-scheme" content="light only">
+<meta name="description" content="千葉県旭市を中心に東総エリアでリフォームを行う、かなめ住まい工房（ポートフォリオ用の架空サイト）。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Outfit:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="logo" href="index.html"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M4 16 17 5l13 11" fill="none" stroke="#1f3a5a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 15v13h18V15" fill="none" stroke="#1f3a5a" stroke-width="3" stroke-linejoin="round"/><rect x="14" y="19" width="6" height="9" fill="#d9542c"/></svg><span>かなめ住まい工房<small>旭市のリフォーム・修理</small></span></a>
+<nav class="gn" aria-label="メニュー"><a href="index.html#reasons"><span>Reasons</span>選ばれる理由</a><a href="index.html#price"><span>Price</span>費用の目安</a><a href="works.html"><span>Works</span>施工事例</a><a href="index.html#voice"><span>Voice</span>口コミ</a><a href="index.html#area"><span>Area</span>対応エリア</a></nav>
+<a class="hd-tel" href="tel:0479000000"><span><b>0479-00-0000</b><span>受付 8:00〜18:00／日曜定休</span></span></a>
+<a class="hd-cta" href="contact.html">見積もり相談</a>
+<button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="spnav">Menu</button>
+</div>
+<nav id="spnav" aria-label="メニュー"><a href="index.html#reasons">選ばれる理由</a><a href="index.html#price">費用の目安</a><a href="index.html#sim">かんたん費用試算</a><a href="works.html">施工事例</a><a href="index.html#voice">口コミ</a><a href="index.html#area">対応エリア</a><a href="contact.html">お問い合わせ</a></nav>
+</header>
+<main>
+<section class="phero"><div class="wrap"><span class="en">Contact</span><p class="crumb"><a href="index.html">トップ</a> ／ お問い合わせ</p><h1>無料見積もり・ご相談</h1><p>下見とお見積もりは無料です。無理な営業はしませんので、お気軽にどうぞ。</p></div></section>
+<section class="band"><div class="wrap">
+<div class="cband" style="margin-bottom:40px">
+<div class="cbox" style="border:1px solid var(--line)"><b>お急ぎの方はお電話で</b><div class="telno">0479-00-0000</div><p class="note">受付 8:00〜18:00／日曜定休</p><a class="btn b-tel" href="tel:0479000000">電話する</a></div>
+<div class="cbox" style="border:1px solid var(--line)" id="line"><b>LINEで写真を送る</b><p>気になる場所の写真を送るだけで、おおよその金額をお伝えします。</p><a class="btn b-line" href="#line">LINEで友だち追加</a><p class="note">ポートフォリオ用のため、ボタンはどこにもつながりません。</p></div>
+</div>
+<h2 style="margin-bottom:20px">フォームで相談する</h2>
+<div class="carry" id="carry"></div>
+<form class="form" id="cform" novalidate>
+<div class="field"><label for="fName">お名前<span class="req">必須</span></label><input id="fName" name="name" autocomplete="name" required></div>
+<div class="field"><label for="fTel">電話番号<span class="req">必須</span></label><input id="fTel" name="tel" type="tel" inputmode="tel" autocomplete="tel" required></div>
+<div class="field"><label for="fMail">メールアドレス<span class="opt">任意</span></label><input id="fMail" name="email" type="email" autocomplete="email"></div>
+<div class="field"><label for="fCity">お住まいの市町村<span class="req">必須</span></label><select id="fCity" required><option value="">選んでください</option><option>旭市</option><option>匝瑳市</option><option>銚子市</option><option>香取市</option><option>東庄町</option><option>横芝光町</option><option>多古町</option><option>その他</option></select></div>
+<fieldset><legend class="field"><span style="font-weight:700">ご相談の内容<span class="opt">複数選べます</span></span></legend>
+<div class="checks" id="kinds"></div></fieldset>
+<fieldset><legend style="font-weight:700;margin-bottom:6px">ご希望の連絡方法</legend>
+<div class="checks"><label><input type="radio" name="way" id="wTel" value="電話" checked>電話</label><label><input type="radio" name="way" id="wMail" value="メール">メール</label><label><input type="radio" name="way" id="wLine" value="LINE">LINE</label></div></fieldset>
+<div class="field"><label for="fPhoto">写真<span class="opt">任意・3枚まで</span></label><input id="fPhoto" type="file" accept="image/*" multiple><p class="hint">気になる場所の写真があると、お見積もりが早くなります。</p><div class="thumbs" id="thumbs"></div></div>
+<div class="field"><label for="fMsg">ご相談内容<span class="opt">任意</span></label><textarea id="fMsg" placeholder="例：お風呂が寒いので、ユニットバスへの交換を考えています。"></textarea></div>
+<p class="hint" id="ferr" role="alert" style="color:var(--cta)"></p>
+<button class="btn b-cta" type="submit" style="width:100%;max-width:360px">この内容で送信する</button>
+<p class="note">ポートフォリオ用のため、実際には送信されません。</p>
+</form>
+<div class="done" id="done" tabindex="-1"><h3>お問い合わせありがとうございます。</h3><p style="margin-top:8px">翌営業日までにご連絡します。（ポートフォリオ用のため、実際には送信されていません）</p></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div class="fmark" aria-hidden="true">Kaname</div>
+<p style="font-weight:700;font-size:18px">かなめ住まい工房</p>
+<p>千葉県旭市｜0479-00-0000（受付 8:00〜18:00／日曜定休）</p>
+<nav aria-label="フッター"><a href="index.html">トップ</a><a href="works.html">施工事例</a><a href="index.html#sim">かんたん費用試算</a><a href="contact.html">お問い合わせ</a></nav>
+<p class="fic">このサイトはポートフォリオ用に制作した架空のサイトです。実在の会社・人物・団体とは関係ありません。掲載している電話番号、口コミ、評価、施工事例はすべてサンプルです。</p>
+</div></footer>
+<div class="fixbar"><a class="f1" href="tel:0479000000">電話する</a><a class="f2" href="contact.html#line">LINEで相談</a><a class="f3" href="contact.html">見積もり依頼</a></div>
+<script src="main.js"></script>
+</body>
+</html>
